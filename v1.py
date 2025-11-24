@@ -12,7 +12,7 @@ plt.rcParams['axes.unicode_minus'] = False
 # 1. 数据加载
 df = pd.read_csv('titanic.csv')  
 print(f"原始数据形状: {df.shape}")
-print(df.head(3))
+print(df.head(5))
 
 # 2. 数据质量检验
 ## 2.1 缺失值分析
